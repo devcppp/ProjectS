@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<objects serializationModel="Studio.02.03.00">
+	<object class="AudioFile" id="{f07c7dd6-5314-46c2-97fe-873ae84f88fa}">
+		<property name="assetPath">
+			<value>01 R (8bit Ver.).mp3</value>
+		</property>
+		<property name="isStreaming">
+			<value>true</value>
+		</property>
+		<property name="frequencyInKHz">
+			<value>44.0999985</value>
+		</property>
+		<property name="channelCount">
+			<value>2</value>
+		</property>
+		<property name="length">
+			<value>145.39755102040817</value>
+		</property>
+		<relationship name="masterAssetFolder">
+			<destination>{c29ff69d-5aca-4ef7-bd9a-1d12a3061794}</destination>
+		</relationship>
+	</object>
+</objects>

@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<objects serializationModel="Studio.02.03.00">
+	<object class="AudioFile" id="{486bee0a-71f8-4cf9-a57c-e667af4d8a78}">
+		<property name="assetPath">
+			<value>basement.mp3</value>
+		</property>
+		<property name="isStreaming">
+			<value>true</value>
+		</property>
+		<property name="frequencyInKHz">
+			<value>8</value>
+		</property>
+		<property name="channelCount">
+			<value>2</value>
+		</property>
+		<property name="length">
+			<value>14.832000000000001</value>
+		</property>
+		<relationship name="masterAssetFolder">
+			<destination>{c29ff69d-5aca-4ef7-bd9a-1d12a3061794}</destination>
+		</relationship>
+	</object>
+</objects>

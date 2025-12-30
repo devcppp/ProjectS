@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<objects serializationModel="Studio.02.03.00">
+	<object class="AudioFile" id="{9f4acd9a-a817-499d-96e6-4a0aee9a2ef1}">
+		<property name="assetPath">
+			<value>zvuc - -FREE DL- zvuc Otoge Collection - 04 Memoir.mp3</value>
+		</property>
+		<property name="isStreaming">
+			<value>true</value>
+		</property>
+		<property name="frequencyInKHz">
+			<value>44.0999985</value>
+		</property>
+		<property name="channelCount">
+			<value>2</value>
+		</property>
+		<property name="length">
+			<value>124.86530612244898</value>
+		</property>
+		<relationship name="masterAssetFolder">
+			<destination>{c29ff69d-5aca-4ef7-bd9a-1d12a3061794}</destination>
+		</relationship>
+	</object>
+</objects>

@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<objects serializationModel="Studio.02.03.00">
+	<object class="AudioFile" id="{7fb252e9-c6fd-436f-88c8-2b9f288c3325}">
+		<property name="assetPath">
+			<value>ES_Sad Cop Story - Ludvig Moulin.mp3</value>
+		</property>
+		<property name="isStreaming">
+			<value>true</value>
+		</property>
+		<property name="frequencyInKHz">
+			<value>48</value>
+		</property>
+		<property name="channelCount">
+			<value>2</value>
+		</property>
+		<property name="length">
+			<value>230.06399999999999</value>
+		</property>
+		<relationship name="masterAssetFolder">
+			<destination>{c29ff69d-5aca-4ef7-bd9a-1d12a3061794}</destination>
+		</relationship>
+	</object>
+</objects>

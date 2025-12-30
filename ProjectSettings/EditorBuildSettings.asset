@@ -1,0 +1,41 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1045 &1
+EditorBuildSettings:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Scenes:
+  - enabled: 0
+    path: Assets/Scenes/SampleScene.unity
+    guid: 99c9720ab356a0642a771bea13969a05
+  - enabled: 1
+    path: Assets/Scenes/Title.unity
+    guid: e93889d5729109b47b2ee01a566be938
+  - enabled: 1
+    path: Assets/Scenes/School.unity
+    guid: 963f862253421bc4cbcea80fcd68d4a3
+  - enabled: 1
+    path: Assets/Scenes/Dos/InCom.unity
+    guid: cbf9be034d0b6d340abc106521cdb44d
+  - enabled: 1
+    path: Assets/Scenes/Dos/Command.unity
+    guid: b8d4804512b4866469691fb0517965e8
+  - enabled: 1
+    path: Assets/Scenes/Dos/RhythmMania/Rhythmmania.unity
+    guid: 3d19e8c4510b9e946bff32d0cf7e3107
+  - enabled: 1
+    path: Assets/Scenes/Dos/CTRL.unity
+    guid: 3c277e98b483ac943bad0dda53b83b68
+  - enabled: 1
+    path: Assets/Scenes/Dos/RhythmMania/InGame.unity
+    guid: 59fd1880b9557034c944f936c050917d
+  - enabled: 1
+    path: Assets/Scenes/Dos/Txt.unity
+    guid: d8c53ec6b3617f242962a7e07a83f3a3
+  - enabled: 1
+    path: Assets/Scenes/Ending.unity
+    guid: e34528f29570d334ba0ace2dd0f9a6fa
+  m_configObjects:
+    com.unity.dt.app-ui: {fileID: 11400000, guid: 1b1c20d82303e4b5781c3ef50ac1449f, type: 2}
+    com.unity.input.settings.actions: {fileID: -944628639613478452, guid: 052faaac586de48259a63d0c4782560b, type: 3}
+  m_UseUCBPForAssetBundles: 0

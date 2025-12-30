@@ -1,0 +1,3 @@
+rep "Cloud Repositories/PjS@14568588885337@cloud"
+  path "/"
+    smartbranch "/main"
